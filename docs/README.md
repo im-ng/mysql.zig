@@ -113,9 +113,6 @@ In prose:
 | Copy a complete, buildable mini-app | [examples](./examples.md) |
 | Understand the module layout and data flow | [architecture](./architecture.md) |
 | Build, configure, run, observe and troubleshoot | [operations](./operations.md) |
-| How the docs are written and checked | [documentation-guide](./documentation-guide.md) |
-| Change history | [changelog](./changelog.md) |
-| What is planned next | [roadmap](./roadmap.md) |
 
 > [!NOTE]
 > `changelog.md` and `roadmap.md` are historical notes at the repository root.
